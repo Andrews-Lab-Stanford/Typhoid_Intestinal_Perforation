@@ -1,0 +1,7 @@
+"Stratum","Antigen_isotype","n_TIP","n_Controls","median_TIP","median_Controls","p"
+"All ages","HlyE IgA",341,48,"38.4","5.3","<0.0001"
+"All ages","LPS IgA",341,48,"111.2","2.9","<0.0001"
+"<10 years","HlyE IgA",152,7,"40.7","7.5","0.0055"
+">=10 years","HlyE IgA",189,41,"34.3","5.0","<0.0001"
+"<10 years","LPS IgA",152,7,"101.7","2.4","0.0221"
+">=10 years","LPS IgA",189,41,"116.8","2.9","<0.0001"

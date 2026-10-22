@@ -1,0 +1,5 @@
+"Antigen_isotype","n_BCxpos","n_BCxneg","median_BCxpos","median_BCxneg","p"
+"HlyE IgA",34,89,"46.1","42.2","0.8013"
+"HlyE IgG",34,89,"120.1","125.6","0.6167"
+"LPS IgA",34,89,"141.2","133.8","0.9257"
+"LPS IgG",34,89,"104.8","125.5","0.5395"

@@ -1,0 +1,298 @@
+Participants: 424 | participant-timepoint rows: 579
+
+--- Fig 1 flow counts ---
+                                                                    Group   n
+                                     Enrolled with evaluable baseline IgA 424
+                                                                      TIP 341
+                                 Controls: confirmed alternative etiology  48
+ Excluded: possible typhoid-related disease without confirmed perforation  35
+                                             Full cohort (TIP + controls) 389
+                        Longitudinal sub-cohort (primary analysis cohort) 154
+                                                                  ... TIP 123
+                                                             ... Controls  31
+ pct_of_enrolled
+            100%
+             80%
+             11%
+              8%
+             92%
+             36%
+             29%
+              7%
+
+Excluded group: n = 35; blood cultures performed = 25; S. Typhi positive = 3 (12%)
+
+--- Table 1 ---
+                                         Parameter       TIP    Control
+                                       Full cohort   n = 341     n = 48
+                                       Age (years) 10 (7-13) 13 (10-15)
+                                     <10 years (%)  152 (45)     7 (15)
+                                    >=10 years (%)  189 (55)    41 (85)
+                                        Female (%)  146 (43)    16 (33)
+                                          Male (%)  195 (57)    32 (67)
+                       Blood culture performed (%)  216 (63)    31 (65)
+                    Salmonella Typhi positive (%)*   57 (26)      0 (0)
+                                                                       
+ Longitudinal sub-cohort (Primary analysis cohort)   n = 123     n = 31
+                                       Age (years) 10 (7-12) 13 (12-15)
+                                     <10 years (%)   60 (49)     4 (13)
+                                    >=10 years (%)   63 (51)    27 (87)
+                                        Female (%)   48 (39)    12 (39)
+                                          Male (%)   75 (61)    19 (61)
+                       Blood culture performed (%)   54 (44)    19 (61)
+                    Salmonella Typhi positive (%)*   34 (63)      0 (0)
+     Total
+   n = 389
+ 10 (7-13)
+  159 (41)
+  230 (59)
+  162 (42)
+  227 (58)
+  247 (63)
+   57 (23)
+          
+   n = 154
+ 10 (8-13)
+   64 (42)
+   90 (58)
+   60 (39)
+   94 (61)
+   73 (47)
+   34 (47)
+
+--- Table 1 comparative tests ---
+                  Cohort Age, TIP vs control (Mann-Whitney p)
+             Full cohort                               <1e-04
+ Longitudinal sub-cohort                               <1e-04
+ Sex, TIP vs control (Fisher p)
+                          0.274
+                              1
+ Blood culture performed, TIP vs control (Fisher p)
+                                                  1
+                                              0.108
+ S. Typhi positivity, TIP vs control (Fisher p)
+                                       0.000344
+                                         <1e-04
+
+--- Table S1: excluded participants ---
+                                                                                             Diagnosis
+                                                                                         Cholecystitis
+                                                                                Intraabdominal abscess
+                                                                       Unexplained primary peritonitis
+                        Mesenteric adenitis or adenopathy with or without splenomegaly or hepatomegaly
+                                                                                      Jejunal necrosis
+ Possibly early typhoid but did incidentally appendectomy as omentum walled off the cecum and appendix
+                                                                                      Regional ileitis
+                                                                                                 Total
+  n
+ 11
+  9
+  7
+  5
+  1
+  1
+  1
+ 35
+
+--- Table S1b: control diagnoses ---
+                                                                                   Diagnosis
+                                                                                Appendicitis
+                                                             Gynecological-related infection
+                                                                     Small bowel obstruction
+                                                   Abdominal crisis with sickle cell disease
+                                                                                      Cancer
+                                                                              Impacted feces
+ Ischemic bowel and mucosal hemorrhagic ischemic mucosal changes of the proximal small bowel
+                                                    Midgut volvulus secondary to malrotation
+                                Ovarian mass torsion with hemoperitoneum causing peritonitis
+                          Perforation proximal to stricture at prior small bowel repair site
+                                                        Peritoneal tuberculosis with ascitis
+                                                    Pyloric channel perforated gastric ulcer
+                                                                   Right iliac fossa abscess
+                                     Right retroperitoneal hematoma due to unreported trauma
+                                                          Severe malaria with abdominal pian
+  n
+ 30
+  4
+  2
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+
+--- Fig 2 Mann-Whitney comparisons (primary analysis cohort, baseline) ---
+    Stratum Antigen_isotype n_TIP n_Controls median_TIP median_Controls       p
+   All ages        HlyE IgA   123         31       42.8             4.6 <0.0001
+   All ages        HlyE IgG   123         31      124.6            14.5 <0.0001
+   All ages         LPS IgA   123         31      134.6             2.7 <0.0001
+   All ages         LPS IgG   123         31      113.4             6.7 <0.0001
+  <10 years        HlyE IgA    60          4       44.3            10.0  0.0934
+ >=10 years        HlyE IgA    63         27       35.4             4.5 <0.0001
+  <10 years        HlyE IgG    60          4      124.7            16.0  0.0575
+ >=10 years        HlyE IgG    63         27      124.1            14.5 <0.0001
+  <10 years         LPS IgA    60          4      103.6            16.8  0.0388
+ >=10 years         LPS IgA    63         27      160.2             2.7 <0.0001
+  <10 years         LPS IgG    60          4      117.5            16.9  0.0152
+ >=10 years         LPS IgG    63         27      110.6             6.6 <0.0001
+
+--- Table S2: BCx-confirmed vs not BCx-confirmed TIP cases (Mann-Whitney) ---
+ Antigen_isotype n_BCxpos n_BCxneg median_BCxpos median_BCxneg      p
+        HlyE IgA       34       89          46.1          42.2 0.8013
+        HlyE IgG       34       89         120.1         125.6 0.6167
+         LPS IgA       34       89         141.2         133.8 0.9257
+         LPS IgG       34       89         104.8         125.5 0.5395
+
+Calculating Table 2 (bootstrap CIs) ...
+
+--- Table 2: diagnostic performance, primary analysis cohort at baseline ---
+                   Model   AgeGroup   N N_TIP N_Controls            AUC_95CI
+                HlyE IgA   All ages 154   123         31 0.939 (0.881-0.997)
+                HlyE IgG   All ages 154   123         31 0.944 (0.888-0.999)
+                 LPS IgA   All ages 154   123         31 0.955 (0.909-1.000)
+                 LPS IgG   All ages 154   123         31 0.956 (0.906-1.000)
+ Combined IgA (HlyE+LPS)   All ages 154   123         31 0.958 (0.909-1.000)
+ Combined IgG (HlyE+LPS)   All ages 154   123         31 0.958 (0.910-1.000)
+           Combined 4-Ab   All ages 154   123         31 0.960 (0.912-1.000)
+                HlyE IgA  <10 years  64    60          4 0.754 (0.335-1.000)
+                HlyE IgG  <10 years  64    60          4 0.787 (0.370-1.000)
+                 LPS IgA  <10 years  64    60          4 0.812 (0.495-1.000)
+                 LPS IgG  <10 years  64    60          4 0.867 (0.624-1.000)
+ Combined IgA (HlyE+LPS)  <10 years  64    60          4 0.817 (0.456-1.000)
+ Combined IgG (HlyE+LPS)  <10 years  64    60          4 0.854 (0.567-1.000)
+           Combined 4-Ab  <10 years  64    60          4 0.850 (0.554-1.000)
+                HlyE IgA >=10 years  90    63         27 0.951 (0.906-0.996)
+                HlyE IgG >=10 years  90    63         27 0.945 (0.897-0.992)
+                 LPS IgA >=10 years  90    63         27 0.978 (0.950-1.000)
+                 LPS IgG >=10 years  90    63         27 0.964 (0.911-1.000)
+ Combined IgA (HlyE+LPS) >=10 years  90    63         27 0.974 (0.943-1.000)
+ Combined IgG (HlyE+LPS) >=10 years  90    63         27 0.966 (0.925-1.000)
+           Combined 4-Ab >=10 years  90    63         27 0.976 (0.946-1.000)
+    Sensitivity_95CI    Specificity_95CI BalancedAccuracy_95CI Youden_threshold
+ 0.919 (0.829-0.976) 0.935 (0.838-1.000)   0.927 (0.866-0.967)             11.8
+ 0.967 (0.821-0.992) 0.903 (0.774-1.000)   0.935 (0.867-0.972)             31.3
+ 0.992 (0.919-1.000) 0.871 (0.742-0.968)   0.931 (0.871-0.984)              9.6
+ 0.992 (0.935-1.000) 0.935 (0.839-1.000)   0.964 (0.899-0.996)             13.5
+ 0.984 (0.911-1.000) 0.903 (0.806-1.000)   0.943 (0.891-0.992)              0.4
+ 0.976 (0.943-1.000) 0.935 (0.839-1.000)   0.956 (0.903-0.992)              0.4
+ 0.976 (0.943-1.000) 0.935 (0.839-1.000)   0.956 (0.907-0.996)              0.6
+ 0.950 (0.833-1.000) 0.750 (0.250-1.000)   0.850 (0.617-1.000)             13.5
+ 1.000 (1.000-1.000) 0.750 (0.250-1.000)   0.875 (0.625-1.000)             28.4
+ 0.933 (0.350-1.000) 0.750 (0.500-1.000)   0.842 (0.667-1.000)             32.0
+ 0.967 (0.467-1.000) 0.750 (0.500-1.000)   0.858 (0.725-1.000)             23.2
+ 1.000 (0.350-1.000) 0.750 (0.500-1.000)   0.875 (0.625-1.000)              0.8
+ 1.000 (0.433-1.000) 0.750 (0.500-1.000)   0.875 (0.717-1.000)              0.5
+ 1.000 (0.383-1.000) 0.750 (0.500-1.000)   0.875 (0.692-1.000)              0.6
+ 0.921 (0.825-0.969) 0.963 (0.889-1.000)   0.942 (0.884-0.976)             11.9
+ 0.937 (0.778-0.984) 0.926 (0.778-1.000)   0.931 (0.852-0.968)             31.3
+ 0.984 (0.952-1.000) 0.926 (0.815-1.000)   0.955 (0.899-1.000)              9.6
+ 0.984 (0.952-1.000) 0.963 (0.889-1.000)   0.974 (0.929-1.000)             15.0
+ 0.968 (0.889-1.000) 0.963 (0.889-1.000)   0.966 (0.913-1.000)              0.7
+ 0.952 (0.889-1.000) 0.963 (0.852-1.000)   0.958 (0.905-0.992)              0.5
+ 0.968 (0.873-1.000) 0.963 (0.889-1.000)   0.966 (0.915-1.000)              0.7
+
+Calculating Table S3 (full cohort, IgA) ...
+
+--- Table S3: IgA performance, full cohort at baseline ---
+                   Model   AgeGroup   N N_TIP N_Controls            AUC_95CI
+                HlyE IgA   All ages 389   341         48 0.925 (0.884-0.965)
+                 LPS IgA   All ages 389   341         48 0.933 (0.883-0.983)
+ Combined IgA (HlyE+LPS)   All ages 389   341         48 0.943 (0.901-0.986)
+                HlyE IgA  <10 years 159   152          7 0.811 (0.583-1.000)
+                 LPS IgA  <10 years 159   152          7 0.757 (0.481-1.000)
+ Combined IgA (HlyE+LPS)  <10 years 159   152          7 0.799 (0.558-1.000)
+                HlyE IgA >=10 years 230   189         41 0.942 (0.912-0.972)
+                 LPS IgA >=10 years 230   189         41 0.966 (0.936-0.996)
+ Combined IgA (HlyE+LPS) >=10 years 230   189         41 0.970 (0.948-0.993)
+    Sensitivity_95CI    Specificity_95CI BalancedAccuracy_95CI Youden_threshold
+ 0.859 (0.792-0.938) 0.938 (0.854-1.000)   0.898 (0.861-0.933)             13.4
+ 0.962 (0.883-0.982) 0.875 (0.771-0.958)   0.918 (0.863-0.957)              9.6
+ 0.947 (0.891-0.974) 0.917 (0.833-0.979)   0.932 (0.890-0.969)              0.6
+ 0.855 (0.796-0.941) 0.857 (0.571-1.000)   0.856 (0.710-0.951)             13.4
+ 0.908 (0.849-1.000) 0.714 (0.429-1.000)   0.811 (0.645-0.964)             31.7
+ 0.954 (0.599-0.987) 0.714 (0.429-1.000)   0.834 (0.685-0.984)              0.9
+ 0.873 (0.804-0.947) 0.976 (0.878-1.000)   0.924 (0.881-0.952)             11.8
+ 0.952 (0.878-0.984) 0.927 (0.854-1.000)   0.940 (0.897-0.977)              9.6
+ 0.942 (0.878-0.979) 0.951 (0.902-1.000)   0.947 (0.915-0.980)              0.5
+
+--- Fig S1 Mann-Whitney comparisons (full cohort, baseline IgA) ---
+    Stratum Antigen_isotype n_TIP n_Controls median_TIP median_Controls       p
+   All ages        HlyE IgA   341         48       38.4             5.3 <0.0001
+   All ages         LPS IgA   341         48      111.2             2.9 <0.0001
+  <10 years        HlyE IgA   152          7       40.7             7.5  0.0055
+ >=10 years        HlyE IgA   189         41       34.3             5.0 <0.0001
+  <10 years         LPS IgA   152          7      101.7             2.4  0.0221
+ >=10 years         LPS IgA   189         41      116.8             2.9 <0.0001
+
+Calculating convalescent diagnostic performance ...
+
+--- Table S4a: diagnostic performance at convalescence ---
+                   Model   AgeGroup   N N_TIP N_Controls            AUC_95CI
+                HlyE IgA   All ages 154   123         31 0.929 (0.875-0.982)
+                HlyE IgG   All ages 154   123         31 0.966 (0.921-1.000)
+                 LPS IgA   All ages 154   123         31 0.889 (0.810-0.968)
+                 LPS IgG   All ages 154   123         31 0.948 (0.897-1.000)
+ Combined IgA (HlyE+LPS)   All ages 154   123         31 0.939 (0.889-0.990)
+ Combined IgG (HlyE+LPS)   All ages 154   123         31 0.968 (0.926-1.000)
+           Combined 4-Ab   All ages 154   123         31 0.968 (0.926-1.000)
+                HlyE IgA  <10 years  64    60          4 0.808 (0.473-1.000)
+                HlyE IgG  <10 years  64    60          4 0.808 (0.442-1.000)
+                 LPS IgA  <10 years  64    60          4 0.733 (0.442-1.000)
+                 LPS IgG  <10 years  64    60          4 0.842 (0.619-1.000)
+ Combined IgA (HlyE+LPS)  <10 years  64    60          4 0.804 (0.513-1.000)
+ Combined IgG (HlyE+LPS)  <10 years  64    60          4 0.829 (0.504-1.000)
+           Combined 4-Ab  <10 years  64    60          4 0.838 (0.528-1.000)
+                HlyE IgA >=10 years  90    63         27 0.947 (0.903-0.990)
+                HlyE IgG >=10 years  90    63         27 0.987 (0.971-1.000)
+                 LPS IgA >=10 years  90    63         27 0.922 (0.844-0.999)
+                 LPS IgG >=10 years  90    63         27 0.974 (0.926-1.000)
+ Combined IgA (HlyE+LPS) >=10 years  90    63         27 0.964 (0.927-1.000)
+ Combined IgG (HlyE+LPS) >=10 years  90    63         27 0.989 (0.970-1.000)
+           Combined 4-Ab >=10 years  90    63         27 0.991 (0.973-1.000)
+    Sensitivity_95CI    Specificity_95CI BalancedAccuracy_95CI Youden_threshold
+ 0.862 (0.756-0.967) 0.903 (0.742-1.000)   0.883 (0.822-0.935)             18.9
+ 0.959 (0.878-0.992) 0.935 (0.870-1.000)   0.947 (0.903-0.988)             59.1
+ 0.919 (0.870-0.976) 0.839 (0.677-0.936)   0.879 (0.806-0.939)             10.7
+ 0.951 (0.886-0.992) 0.935 (0.806-1.000)   0.943 (0.879-0.976)             25.3
+ 0.935 (0.797-0.992) 0.871 (0.742-0.968)   0.903 (0.835-0.959)              0.6
+ 0.992 (0.959-1.000) 0.935 (0.839-1.000)   0.964 (0.911-1.000)              0.5
+ 0.992 (0.959-1.000) 0.935 (0.839-1.000)   0.964 (0.911-1.000)              0.5
+ 0.967 (0.317-1.000) 0.750 (0.500-1.000)   0.858 (0.650-1.000)              9.4
+ 1.000 (0.350-1.000) 0.750 (0.500-1.000)   0.875 (0.625-1.000)             37.3
+ 0.917 (0.367-1.000) 1.000 (0.500-1.000)   0.958 (0.683-0.992)              3.8
+ 0.883 (0.450-1.000) 1.000 (0.500-1.000)   0.942 (0.725-0.992)             45.1
+ 0.933 (0.367-1.000) 0.750 (0.500-1.000)   0.842 (0.675-0.983)              0.8
+ 1.000 (0.350-1.000) 0.750 (0.500-1.000)   0.875 (0.675-1.000)              0.7
+ 1.000 (0.383-1.000) 0.750 (0.500-1.000)   0.875 (0.683-1.000)              0.6
+ 0.873 (0.730-0.984) 0.926 (0.778-1.000)   0.899 (0.833-0.952)             18.9
+ 0.937 (0.857-1.000) 1.000 (0.926-1.000)   0.968 (0.921-0.992)             59.1
+ 0.952 (0.905-1.000) 0.889 (0.777-1.000)   0.921 (0.854-0.981)             11.1
+ 0.984 (0.937-1.000) 0.963 (0.852-1.000)   0.974 (0.921-1.000)             25.3
+ 0.968 (0.810-1.000) 0.889 (0.778-1.000)   0.929 (0.860-0.981)              0.5
+ 0.984 (0.952-1.000) 0.963 (0.889-1.000)   0.974 (0.929-1.000)              0.4
+ 1.000 (0.968-1.000) 0.963 (0.889-1.000)   0.981 (0.936-1.000)              0.4
+
+--- Table S4b: AUC, presentation vs convalescence (all ages) ---
+                   Model    AUC_presentation   AUC_convalescence
+                HlyE IgA 0.939 (0.881-0.997) 0.929 (0.875-0.982)
+                HlyE IgG 0.944 (0.888-0.999) 0.966 (0.921-1.000)
+                 LPS IgA 0.955 (0.909-1.000) 0.889 (0.810-0.968)
+                 LPS IgG 0.956 (0.906-1.000) 0.948 (0.897-1.000)
+ Combined IgA (HlyE+LPS) 0.958 (0.909-1.000) 0.939 (0.889-0.990)
+ Combined IgG (HlyE+LPS) 0.958 (0.910-1.000) 0.968 (0.926-1.000)
+           Combined 4-Ab 0.960 (0.912-1.000) 0.968 (0.926-1.000)
+ DeLong p (unpaired)
+              0.7990
+              0.5447
+              0.1558
+              0.8316
+              0.5936
+              0.7714
+              0.8089
